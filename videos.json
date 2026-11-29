@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T14:55:59.504710+00:00",
+  "updatedAt": "2026-11-29T23:39:21.159724+00:00",
   "channels": [
     {
       "handle": "raisingfloofz",
@@ -38,6 +38,37 @@
     }
   ],
   "videos": [
+    {
+      "id": "udxj54ATMXY",
+      "channelId": "UCM6bVi_txFlfakBPgpA1Fuw",
+      "handle": "raisingfloofz",
+      "title": "She was fascinated! #essacommunity #essa #christmas",
+      "published": "2026-11-29T19:00:10+00:00",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/udxj54ATMXY/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "_8TrvKhU2KY",
+      "channelId": "UCM6bVi_txFlfakBPgpA1Fuw",
+      "handle": "raisingfloofz",
+      "title": "Taking my ESSA to See Christmas Lights! | ESSA Bonding Idea! | ft. Trouble",
+      "published": "2026-11-29T17:30:09+00:00",
+      "description": "We took Trouble to see Christmas Lights!\nMake sure to tag me if you do the same with your ESSA! \n\n#essa #essacommunity #christmas",
+      "thumbnail": "https://i.ytimg.com/vi/_8TrvKhU2KY/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "DFc1xRYyAJc",
+      "channelId": "UCM6bVi_txFlfakBPgpA1Fuw",
+      "handle": "raisingfloofz",
+      "title": "Bring Your ESSA to Life! | ESSAzLife Tap | GitHub Web App Tutorial",
+      "published": "2026-11-29T16:00:06+00:00",
+      "description": "it's also important to note that if using chatgpt for your index.html, it might ask you to describe better what you are envisioning because some sites and projects require chat to also make style.css (cascading style sheet that tells the the site what to look like), script.js (JavaScript, a type of coding language), and index.html (tells the page what to look like and what to do).\n\nmy recommendation for NFC tags: \n50 Pcs NFC Tags Sticker with NTAG215 Chip NFC Stickers Adhesive Labels Transparent",
+      "thumbnail": "https://i.ytimg.com/vi/DFc1xRYyAJc/hqdefault.jpg",
+      "durationSeconds": 0,
+      "videoType": "short"
+    },
     {
       "id": "GcdUPJoC23k",
       "channelId": "UCSvMD3HKwg2_RplLji4qr-g",
@@ -200,17 +231,6 @@
       "thumbnail": "https://i.ytimg.com/vi/OUbD_3Iru28/hqdefault.jpg",
       "videoType": "short",
       "durationSeconds": 7
-    },
-    {
-      "id": "DFc1xRYyAJc",
-      "channelId": "UCM6bVi_txFlfakBPgpA1Fuw",
-      "handle": "raisingfloofz",
-      "title": "Bring Your ESSA to Life! | ESSAzLife Tap | GitHub Web App Tutorial",
-      "published": "2026-11-24T11:33:55+00:00",
-      "description": "it's also important to note that if using chatgpt for your index.html, it might ask you to describe better what you are envisioning because some sites and projects require chat to also make style.css (cascading style sheet that tells the the site what to look like), script.js (JavaScript, a type of coding language), and index.html (tells the page what to look like and what to do).\n\nmy recommendation for NFC tags: \n50 Pcs NFC Tags Sticker with NTAG215 Chip NFC Stickers Adhesive Labels Transparent",
-      "thumbnail": "https://i.ytimg.com/vi/DFc1xRYyAJc/hqdefault.jpg",
-      "durationSeconds": 0,
-      "videoType": "short"
     },
     {
       "id": "bW8JvrBhl1s",
