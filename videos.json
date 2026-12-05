@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T00:32:44.168037+00:00",
+  "updatedAt": "2026-12-05T15:05:52.760644+00:00",
   "channels": [
     {
       "handle": "raisingfloofz",
@@ -46,7 +46,8 @@
       "published": "2026-12-04T20:45:13+00:00",
       "description": "",
       "thumbnail": "https://i.ytimg.com/vi/OmOQtCSR9BQ/hqdefault.jpg",
-      "videoType": "unknown"
+      "videoType": "short",
+      "durationSeconds": 47
     },
     {
       "id": "a4qRuaU8VTo",
@@ -76,7 +77,8 @@
       "published": "2026-12-04T01:12:04+00:00",
       "description": "",
       "thumbnail": "https://i.ytimg.com/vi/DeRTO7tEjwY/hqdefault.jpg",
-      "videoType": "unknown"
+      "videoType": "short",
+      "durationSeconds": 50
     },
     {
       "id": "wSFecPno7-g",
