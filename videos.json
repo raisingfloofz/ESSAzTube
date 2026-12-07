@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T05:52:18.020807+00:00",
+  "updatedAt": "2026-12-07T18:15:11.156890+00:00",
   "channels": [
     {
       "handle": "raisingfloofz",
@@ -39,6 +39,17 @@
   ],
   "videos": [
     {
+      "id": "nizlQof_ifw",
+      "channelId": "UC0ku6aOVIqhIqBERx5qqozQ",
+      "handle": "CuddlyHowlers",
+      "title": "my ESSA fav foods 😋 #essa #essacommunity #plush #stuffedanimals #douglasdog #fyp",
+      "published": "2026-12-07T15:31:31+00:00",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/nizlQof_ifw/hqdefault.jpg",
+      "durationSeconds": 30,
+      "videoType": "short"
+    },
+    {
       "id": "QeCHMtQId94",
       "channelId": "UCSvMD3HKwg2_RplLji4qr-g",
       "handle": "Wobbles_Essa",
@@ -46,7 +57,8 @@
       "published": "2026-12-06T22:57:28+00:00",
       "description": "#Essa#adventCalendar #christmas #foryou #fypシ゚viral #vlog#viral #essacommunity#essa#essa​ #foryou​ #fypシ゚viral​ #kandi​ #emotional​ support #puppeteering​ #shortvideo​ #shorts​ \n\n#essa #foryou #kandi #puppeteering \n\n\n#Essa#adventCalendar #christmas #foryou #fypシ゚viral #vlog#essa​ #foryou​ #fypシ゚viral​ #kandi​ #emotional​ support #puppeteering​ #shortvideo​ #shorts​ \n\n#essa #foryou #kandi #puppeteering \n\n\n#Essa#adventCalendar #christmas #foryou #fypシ゚viral #vlog#essa​ #foryou​ #fypシ゚viral​ #kandi",
       "thumbnail": "https://i.ytimg.com/vi/QeCHMtQId94/hqdefault.jpg",
-      "videoType": "unknown"
+      "videoType": "short",
+      "durationSeconds": 21
     },
     {
       "id": "uLBg1J2Ckec",
