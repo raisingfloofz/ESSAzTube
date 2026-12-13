@@ -1,0 +1,16 @@
+{
+  "videos": [
+    {
+      "id": "u9tJA8uSW5Q",
+      "title": "Cupcake — Short 1",
+      "published": "2026-12-11",
+      "videoType": "short"
+    },
+    {
+      "id": "2dpqjVfoRfI",
+      "title": "Cupcake — Short 2",
+      "published": "2026-12-11",
+      "videoType": "short"
+    }
+  ]
+}
