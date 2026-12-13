@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-13T17:01:26.528957+00:00",
+  "updatedAt": "2026-12-13T20:48:50.177475+00:00",
   "channels": [
     {
       "handle": "raisingfloofz",
       "id": "UCM6bVi_txFlfakBPgpA1Fuw",
       "name": "Raising Floofz",
-      "avatar": "https://yt3.googleusercontent.com/5QJeGz5T8XwlOl3H5P8rlRtTCpcIgKbngQgqrts3nQNMtyiHBGNirkDediwVu3ARj_A8uvRER4o=s900-c-k-c0x00ffffff-no-rj",
+      "avatar": "https://yt3.googleusercontent.com/2i-Ld0AjEh5OP9bp8XLWTb5PPanvDjaA8BxnOagjmGk30zpXpTEaRsXBZFRTh-Acea2HecvUag=s900-c-k-c0x00ffffff-no-rj",
       "featured": true
     },
     {
@@ -66,6 +66,36 @@
     }
   ],
   "videos": [
+    {
+      "id": "wR68Rtq9eP0",
+      "channelId": "UCSvMD3HKwg2_RplLji4qr-g",
+      "handle": "Wobbles_Essa",
+      "title": "day 13 #Essa#adventCalendar #christmas #foryou #fypシ゚viral #vlog#viral #essacommunity#essa",
+      "published": "2026-12-13T20:10:16+00:00",
+      "description": "#Essa#adventCalendar #christmas #foryou #fypシ゚viral #vlog#viral #essacommunity#essa#Essa#adventCalendar #christmas #foryou #fypシ゚viral #vlog#viral #essacommunity#essa#Essa#adventCalendar #christmas #foryou #fypシ゚viral #vlog#viral #essacommunity#essa#Essa#adventCalendar #christmas #foryou #fypシ゚viral #vlog#viral #essacommunity#essa#Essa#adventCalendar #christmas #foryou #fypシ゚viral #vlog#viral #essacommunity#essa#Essa#adventCalendar #christmas #foryou #fypシ゚viral #vlog#viral #essacommunity#essa#E",
+      "thumbnail": "https://i.ytimg.com/vi/wR68Rtq9eP0/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "Dk1xSSW7L2w",
+      "channelId": "UCM6bVi_txFlfakBPgpA1Fuw",
+      "handle": "raisingfloofz",
+      "title": "Who was your favorite? #essa #essacommunity #christmas",
+      "published": "2026-12-13T19:39:46+00:00",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/Dk1xSSW7L2w/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "nJcTaTOXuEo",
+      "channelId": "UCMdBjQTdOJhKIt3C-9Luq-Q",
+      "handle": "Those-fluffy-pupz-q6r",
+      "title": "Me with my besties 😁✨💕🥹👍🫪",
+      "published": "2026-12-13T18:39:55+00:00",
+      "description": "#funny #dog #cat #cute #viral #shorts #lol #bff (the green dog and cat are my bffs plushies :D)",
+      "thumbnail": "https://i.ytimg.com/vi/nJcTaTOXuEo/hqdefault.jpg",
+      "videoType": "unknown"
+    },
     {
       "id": "ApttzhHJwMA",
       "channelId": "UC0ku6aOVIqhIqBERx5qqozQ",
@@ -368,7 +398,8 @@
       "published": "2026-12-10T02:51:08+00:00",
       "description": "",
       "thumbnail": "https://i.ytimg.com/vi/BHaKaqartls/hqdefault.jpg",
-      "videoType": "unknown"
+      "videoType": "short",
+      "durationSeconds": 5
     },
     {
       "id": "mehZuIDBM5I",
