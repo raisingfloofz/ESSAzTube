@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T20:48:50.177475+00:00",
+  "updatedAt": "2026-12-14T12:04:58.779626+00:00",
   "channels": [
     {
       "handle": "raisingfloofz",
@@ -66,6 +66,46 @@
     }
   ],
   "videos": [
+    {
+      "id": "P9CXJloOHsE",
+      "channelId": "UC8XT0yTfdB1bdenc5ErNsbg",
+      "handle": "Sharkiepawz-YT",
+      "title": "Duet with @S0da_iz_w3ird-essa #essa #dssa #essacommunity #essacomp",
+      "published": "2026-12-14T02:19:51+00:00",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/P9CXJloOHsE/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "gRyVAdq2DzU",
+      "channelId": "UC8XT0yTfdB1bdenc5ErNsbg",
+      "handle": "Sharkiepawz-YT",
+      "title": "Duet with @H3lping_Hounds #essa #dssa #essacommunity #essacomp",
+      "published": "2026-12-14T02:17:15+00:00",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/gRyVAdq2DzU/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "0YDYiRahIA4",
+      "channelId": "UC8XT0yTfdB1bdenc5ErNsbg",
+      "handle": "Sharkiepawz-YT",
+      "title": "We all need sunshine #essa #dssa #essacommunity #essacomp",
+      "published": "2026-12-14T02:11:33+00:00",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/0YDYiRahIA4/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "uHPxaK_NnEQ",
+      "channelId": "UC0ku6aOVIqhIqBERx5qqozQ",
+      "handle": "CuddlyHowlers",
+      "title": "Do you have a christmas theme essa? 🎄#essa #essacommunity #plush #stuffedanimals #fyp",
+      "published": "2026-12-14T00:38:15+00:00",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/uHPxaK_NnEQ/hqdefault.jpg",
+      "videoType": "unknown"
+    },
     {
       "id": "wR68Rtq9eP0",
       "channelId": "UCSvMD3HKwg2_RplLji4qr-g",
@@ -224,7 +264,8 @@
       "published": "2026-12-11T23:45:30+00:00",
       "description": "",
       "thumbnail": "https://i.ytimg.com/vi/LURMbMT4IFo/hqdefault.jpg",
-      "videoType": "unknown"
+      "videoType": "short",
+      "durationSeconds": 40
     },
     {
       "id": "KKmO9093CcE",
