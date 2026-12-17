@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T04:24:15.207189+00:00",
+  "updatedAt": "2026-12-17T12:16:07.988313+00:00",
   "channels": [
     {
       "handle": "raisingfloofz",
@@ -217,7 +217,8 @@
       "published": "2026-12-15T02:30:59+00:00",
       "description": "",
       "thumbnail": "https://i.ytimg.com/vi/T1r5edbQQ8o/hqdefault.jpg",
-      "videoType": "unknown"
+      "videoType": "short",
+      "durationSeconds": 15
     },
     {
       "id": "vEXnvoP1IiI",
@@ -238,7 +239,8 @@
       "published": "2026-12-15T01:36:56+00:00",
       "description": "",
       "thumbnail": "https://i.ytimg.com/vi/XSQp1s8mdnk/hqdefault.jpg",
-      "videoType": "unknown"
+      "videoType": "short",
+      "durationSeconds": 14
     },
     {
       "id": "eRPHywGZHE8",
@@ -371,7 +373,8 @@
       "published": "2026-12-13T15:30:26+00:00",
       "description": "",
       "thumbnail": "https://i.ytimg.com/vi/ApttzhHJwMA/hqdefault.jpg",
-      "videoType": "unknown"
+      "videoType": "short",
+      "durationSeconds": 8
     },
     {
       "id": "tIZrIBBntiA",
@@ -525,7 +528,8 @@
       "published": "2026-12-11T18:24:04+00:00",
       "description": "The Pink Pumpkin story will be reupload on Sunday but let's just say you'll soon learn about what has happened, why, and if any of it could ever be undone.",
       "thumbnail": "https://i.ytimg.com/vi/OVF-aXLuVAE/hqdefault.jpg",
-      "videoType": "unknown"
+      "videoType": "short",
+      "durationSeconds": 17
     },
     {
       "id": "FV0sbH0G6BI",
