@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:17:52.327472+00:00",
+  "updatedAt": "2026-12-18T21:31:33.567326+00:00",
   "channels": [
     {
       "handle": "raisingfloofz",
@@ -67,6 +67,27 @@
   ],
   "videos": [
     {
+      "id": "tmIdCV0pJCY",
+      "channelId": "UC4RMvAG9z6x58N0wnnfB1nw",
+      "handle": "Sharky-sharks5892",
+      "title": "#essa #essacommunity #essaplush #fypシ #fypシ゚viral",
+      "published": "2026-12-18T20:47:36+00:00",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/tmIdCV0pJCY/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "OFxqwir4j9E",
+      "channelId": "UCM6bVi_txFlfakBPgpA1Fuw",
+      "handle": "raisingfloofz",
+      "title": "Pinterest ESSAs Reviews!",
+      "published": "2026-12-18T19:00:09+00:00",
+      "description": "in this video I review ten Pinterest ESSA photos and give credit! \n\n#essa #essacommunity",
+      "thumbnail": "https://i.ytimg.com/vi/OFxqwir4j9E/hqdefault.jpg",
+      "durationSeconds": 0,
+      "videoType": "short"
+    },
+    {
       "id": "SpcGBmJAUzw",
       "channelId": "UCSvMD3HKwg2_RplLji4qr-g",
       "handle": "Wobbles_Essa",
@@ -84,7 +105,8 @@
       "published": "2026-12-17T22:22:36+00:00",
       "description": "#Essa#adventCalendar #christmas #foryou #fypシ゚viral #vlog#viral #essacommunity#essa?#Essa#adventCalendar #christmas #foryou #fypシ゚viral #vlog#viral #essacommunity#essa#Essa#adventCalendar #christmas #foryou #fypシ゚viral #vlog#viral #essacommunity#essa#Essa#adventCalendar #christmas #foryou #fypシ゚viral #vlog#viral #essacommunity#essa#Essa#adventCalendar #christmas #foryou #fypシ゚viral #vlog#viral #essacommunity#essa#Essa#adventCalendar #christmas #foryou #fypシ゚viral #vlog#Essa#adventCalendar #chris",
       "thumbnail": "https://i.ytimg.com/vi/3GxcOAQ7xnk/hqdefault.jpg",
-      "videoType": "unknown"
+      "videoType": "short",
+      "durationSeconds": 44
     },
     {
       "id": "Tr6_WjtHm9U",
@@ -105,17 +127,6 @@
       "description": "",
       "thumbnail": "https://i.ytimg.com/vi/NKKY3_MCT0E/hqdefault.jpg",
       "durationSeconds": 15,
-      "videoType": "short"
-    },
-    {
-      "id": "OFxqwir4j9E",
-      "channelId": "UCM6bVi_txFlfakBPgpA1Fuw",
-      "handle": "raisingfloofz",
-      "title": "Pinterest ESSAs Reviews!",
-      "published": "2026-12-17T14:43:09+00:00",
-      "description": "in this video I review ten Pinterest ESSA photos and give credit! \n\n#essa #essacommunity",
-      "thumbnail": "https://i.ytimg.com/vi/OFxqwir4j9E/hqdefault.jpg",
-      "durationSeconds": 0,
       "videoType": "short"
     },
     {
@@ -198,7 +209,8 @@
       "published": "2026-12-15T18:25:14+00:00",
       "description": "",
       "thumbnail": "https://i.ytimg.com/vi/DRmpgNwUBSE/hqdefault.jpg",
-      "videoType": "unknown"
+      "videoType": "short",
+      "durationSeconds": 6
     },
     {
       "id": "KVm75PXURvU",
@@ -218,7 +230,8 @@
       "published": "2026-12-15T15:05:28+00:00",
       "description": "#essa​ #foryou​ #fypシ゚viral​ #kandi​ #emotional​ support #puppeteering​ #shortvideo​ #shorts​ \n\n#essa #foryou #kandi #puppeteering \n\n\n#essa​ #foryou​ #fypシ゚viral​ #kandi​ #emotional​ support #puppeteering​ #shortvideo​ #shorts​ \n\n#essa #foryou #kandi #Essa#adventCalendar #christmas #foryou #fypシ゚viral #vlog#viral #essacommunity#essa#Essa#adventCalendar #christmas #foryou #fypシ゚viral #vlog#viral #essacommunity#essa#Essa#adventCalendar #christmas #foryou #fypシ゚viral #vlog#viral #essacommunity#essa",
       "thumbnail": "https://i.ytimg.com/vi/TtdbGUnZYDs/hqdefault.jpg",
-      "videoType": "unknown"
+      "videoType": "short",
+      "durationSeconds": 15
     },
     {
       "id": "pExaNd8wHeY",
@@ -260,7 +273,8 @@
       "published": "2026-12-15T02:36:33+00:00",
       "description": "",
       "thumbnail": "https://i.ytimg.com/vi/tOTSS7ApxOw/hqdefault.jpg",
-      "videoType": "unknown"
+      "videoType": "short",
+      "durationSeconds": 25
     },
     {
       "id": "T1r5edbQQ8o",
