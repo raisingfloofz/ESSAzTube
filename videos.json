@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T03:42:48.100844+00:00",
+  "updatedAt": "2026-12-18T11:55:03.650796+00:00",
   "channels": [
     {
       "handle": "raisingfloofz",
@@ -639,7 +639,8 @@
       "published": "2026-12-11T03:12:50+00:00",
       "description": "",
       "thumbnail": "https://i.ytimg.com/vi/Z52gTE9pMMM/hqdefault.jpg",
-      "videoType": "unknown"
+      "videoType": "short",
+      "durationSeconds": 15
     },
     {
       "id": "2yWW0mzKtrE",
