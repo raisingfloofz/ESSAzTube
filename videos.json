@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:31:33.567326+00:00",
+  "updatedAt": "2026-12-19T03:38:41.206652+00:00",
   "channels": [
     {
       "handle": "raisingfloofz",
@@ -61,11 +61,31 @@
       "handle": "Those-fluffy-pupz-q6r",
       "id": "UCMdBjQTdOJhKIt3C-9Luq-Q",
       "name": "Those Fluffy Puppiez 🫧",
-      "avatar": "https://yt3.googleusercontent.com/bgwMEAlXrM_WtwqE9zeOjIF8br6ko0mmAwMTd-58fZO2Q0kJIBYZegd2Jc-lc00ACL5YLbc0nQ=s900-c-k-c0x00ffffff-no-rj",
+      "avatar": "https://yt3.googleusercontent.com/0qT2YoYKjzDwDQ_Y8QWB46O6swUFAdypWSX_c_qtu8vYlh03EbP4GkqLsADRm1TkAlT5pwPl=s900-c-k-c0x00ffffff-no-rj",
       "featured": true
     }
   ],
   "videos": [
+    {
+      "id": "lYuFBy3SWGE",
+      "channelId": "UCMdBjQTdOJhKIt3C-9Luq-Q",
+      "handle": "Those-fluffy-pupz-q6r",
+      "title": "sorry Jesus used the title to hit Satan ￼😏🤭💕😁✨￼",
+      "published": "2026-12-18T22:52:45+00:00",
+      "description": "#funny #fyp #shorts #viral #plush #essa #essacommunity #cute #douglas",
+      "thumbnail": "https://i.ytimg.com/vi/lYuFBy3SWGE/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "ci8HjifWCy0",
+      "channelId": "UCM6bVi_txFlfakBPgpA1Fuw",
+      "handle": "raisingfloofz",
+      "title": "Inside Voice. @wearevoila #essa #essacommunity",
+      "published": "2026-12-18T22:00:24+00:00",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/ci8HjifWCy0/hqdefault.jpg",
+      "videoType": "unknown"
+    },
     {
       "id": "tmIdCV0pJCY",
       "channelId": "UC4RMvAG9z6x58N0wnnfB1nw",
@@ -116,7 +136,8 @@
       "published": "2026-12-17T21:00:07+00:00",
       "description": "",
       "thumbnail": "https://i.ytimg.com/vi/Tr6_WjtHm9U/hqdefault.jpg",
-      "videoType": "unknown"
+      "videoType": "short",
+      "durationSeconds": 14
     },
     {
       "id": "NKKY3_MCT0E",
@@ -674,7 +695,8 @@
       "published": "2026-12-11T03:10:52+00:00",
       "description": "",
       "thumbnail": "https://i.ytimg.com/vi/2yWW0mzKtrE/hqdefault.jpg",
-      "videoType": "unknown"
+      "videoType": "short",
+      "durationSeconds": 12
     },
     {
       "id": "54oOQN9kH1Q",
@@ -694,7 +716,8 @@
       "published": "2026-12-11T03:05:52+00:00",
       "description": "",
       "thumbnail": "https://i.ytimg.com/vi/77gbsftIkXA/hqdefault.jpg",
-      "videoType": "unknown"
+      "videoType": "short",
+      "durationSeconds": 15
     },
     {
       "id": "UrJIiYtBa8g",
