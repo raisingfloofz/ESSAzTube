@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T16:43:24.227441+00:00",
+  "updatedAt": "2026-12-20T21:00:51.083174+00:00",
   "channels": [
     {
       "handle": "raisingfloofz",
@@ -66,6 +66,56 @@
     }
   ],
   "videos": [
+    {
+      "id": "eEKlmo_A5LU",
+      "channelId": "UCjV7sToWKSNX_chZ45-t02A",
+      "handle": "OliPaws_ESSA",
+      "title": "Unknown",
+      "published": "2026-12-20T20:53:55+00:00",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/eEKlmo_A5LU/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "70mFDXl6YJk",
+      "channelId": "UCSvMD3HKwg2_RplLji4qr-g",
+      "handle": "Wobbles_Essa",
+      "title": "back home!#essa​ #foryou​ #fypシ゚viral​ #kandi​ #puppeteering​ #shortvideo​ #shorts​ #essa #foryou",
+      "published": "2026-12-20T18:44:44+00:00",
+      "description": "#essa​ #foryou​ #fypシ゚viral​ #kandi​ #emotional​ support #puppeteering​ #shortvideo​ #shorts​ \n\n#essa #foryou #kandi #puppeteering \n\n\n#essa​ #foryou​ #fypシ゚viral​ #kandi​ #emotional​ support #puppeteering​ #shortvideo​ #shorts​ \n\n#essa #foryou #kandi #puppeteering \n\n\n#essa​ #foryou​ #fypシ゚viral​ #kandi​ #emotional​ support #puppeteering​ #shortvideo​ #shorts​ \n\n#essa #foryou #kandi #puppeteering \n\n\n#essa​ #foryou​ #fypシ゚viral​ #kandi​ #emotional​ support #puppeteering​ #shortvideo​ #shorts​ \n\n#e",
+      "thumbnail": "https://i.ytimg.com/vi/70mFDXl6YJk/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "oIhLaL232gk",
+      "channelId": "UC0ku6aOVIqhIqBERx5qqozQ",
+      "handle": "CuddlyHowlers",
+      "title": "it's almost here!! #essa #essacommunity #plush #douglasdog #stuffedanimals #fyp",
+      "published": "2026-12-20T17:33:59+00:00",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/oIhLaL232gk/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "6TIERF9eKPo",
+      "channelId": "UCjV7sToWKSNX_chZ45-t02A",
+      "handle": "OliPaws_ESSA",
+      "title": "Wow! Get it sir nug! #cute #sirnug #myson",
+      "published": "2026-12-20T17:26:48+00:00",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/6TIERF9eKPo/hqdefault.jpg",
+      "videoType": "unknown"
+    },
+    {
+      "id": "8tuxi5QaKno",
+      "channelId": "UCMdBjQTdOJhKIt3C-9Luq-Q",
+      "handle": "Those-fluffy-pupz-q6r",
+      "title": "THIS IS A PART OF ME.💕✨🥹",
+      "published": "2026-12-20T17:09:52+00:00",
+      "description": "#funny #cute #viral #essa #essacommunity #plush #dog #music #shorts",
+      "thumbnail": "https://i.ytimg.com/vi/8tuxi5QaKno/hqdefault.jpg",
+      "videoType": "unknown"
+    },
     {
       "id": "x8T0oc35k4w",
       "channelId": "UCSvMD3HKwg2_RplLji4qr-g",
@@ -531,7 +581,8 @@
       "published": "2026-12-13T18:39:55+00:00",
       "description": "#funny #dog #cat #cute #viral #shorts #lol #bff (the green dog and cat are my bffs plushies :D)",
       "thumbnail": "https://i.ytimg.com/vi/nJcTaTOXuEo/hqdefault.jpg",
-      "videoType": "unknown"
+      "videoType": "short",
+      "durationSeconds": 12
     },
     {
       "id": "ApttzhHJwMA",
