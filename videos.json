@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T03:22:21.109629+00:00",
+  "updatedAt": "2026-12-20T11:31:35.204980+00:00",
   "channels": [
     {
       "handle": "raisingfloofz",
@@ -104,7 +104,8 @@
       "published": "2026-12-19T18:00:13+00:00",
       "description": "",
       "thumbnail": "https://i.ytimg.com/vi/LfQoHOr-K0I/hqdefault.jpg",
-      "videoType": "unknown"
+      "videoType": "short",
+      "durationSeconds": 30
     },
     {
       "id": "KtXoU4je6OI",
@@ -135,7 +136,8 @@
       "published": "2026-12-18T22:52:45+00:00",
       "description": "#funny #fyp #shorts #viral #plush #essa #essacommunity #cute #douglas",
       "thumbnail": "https://i.ytimg.com/vi/lYuFBy3SWGE/hqdefault.jpg",
-      "videoType": "unknown"
+      "videoType": "short",
+      "durationSeconds": 23
     },
     {
       "id": "ci8HjifWCy0",
@@ -497,7 +499,8 @@
       "published": "2026-12-13T20:10:16+00:00",
       "description": "#Essa#adventCalendar #christmas #foryou #fypシ゚viral #vlog#viral #essacommunity#essa#Essa#adventCalendar #christmas #foryou #fypシ゚viral #vlog#viral #essacommunity#essa#Essa#adventCalendar #christmas #foryou #fypシ゚viral #vlog#viral #essacommunity#essa#Essa#adventCalendar #christmas #foryou #fypシ゚viral #vlog#viral #essacommunity#essa#Essa#adventCalendar #christmas #foryou #fypシ゚viral #vlog#viral #essacommunity#essa#Essa#adventCalendar #christmas #foryou #fypシ゚viral #vlog#viral #essacommunity#essa#E",
       "thumbnail": "https://i.ytimg.com/vi/wR68Rtq9eP0/hqdefault.jpg",
-      "videoType": "unknown"
+      "videoType": "short",
+      "durationSeconds": 30
     },
     {
       "id": "Dk1xSSW7L2w",
@@ -559,7 +562,8 @@
       "published": "2026-12-12T22:28:36+00:00",
       "description": "",
       "thumbnail": "https://i.ytimg.com/vi/sAcMdmg_M4Q/hqdefault.jpg",
-      "videoType": "unknown"
+      "videoType": "short",
+      "durationSeconds": 9
     },
     {
       "id": "Q9t13lJPdrU",
