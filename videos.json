@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T04:19:10.051487+00:00",
+  "updatedAt": "2026-12-26T12:19:39.514791+00:00",
   "channels": [
     {
       "handle": "raisingfloofz",
@@ -66,6 +66,40 @@
     }
   ],
   "videos": [
+    {
+      "id": "jQDerzDtEL4",
+      "channelId": "UC8XT0yTfdB1bdenc5ErNsbg",
+      "handle": "Sharkiepawz-YT",
+      "title": "Christmas haul 2026 part 1. {My first long form video}",
+      "published": "2026-12-26T03:56:16+00:00",
+      "description": "Voice reveal I guess. {NOT what my voice usually sounds like I’m sick}",
+      "thumbnail": "https://i.ytimg.com/vi/jQDerzDtEL4/hqdefault.jpg",
+      "tabType": "full",
+      "durationSeconds": 221,
+      "videoType": "full"
+    },
+    {
+      "id": "1SMsO97FuK8",
+      "channelId": "UC8XT0yTfdB1bdenc5ErNsbg",
+      "handle": "Sharkiepawz-YT",
+      "title": "Merry Christmas to everyone who celebrates  #essa #essacommunity #essacomp",
+      "published": "2026-12-26T03:43:50+00:00",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/1SMsO97FuK8/hqdefault.jpg",
+      "tabType": "short",
+      "videoType": "short"
+    },
+    {
+      "id": "W7-_cHzrqGs",
+      "channelId": "UCMdBjQTdOJhKIt3C-9Luq-Q",
+      "handle": "Those-fluffy-pupz-q6r",
+      "title": "Merry Christmas!! 🎄",
+      "published": "2026-12-26T00:06:30+00:00",
+      "description": "#funny #cute #christmas #viral #shorts #essa #essacommunity #plush #dog",
+      "thumbnail": "https://i.ytimg.com/vi/W7-_cHzrqGs/hqdefault.jpg",
+      "tabType": "short",
+      "videoType": "short"
+    },
     {
       "id": "2I1uyai9ddM",
       "channelId": "UCSvMD3HKwg2_RplLji4qr-g",
