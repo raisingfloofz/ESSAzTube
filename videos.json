@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T04:37:39.147062+00:00",
+  "updatedAt": "2027-01-02T12:56:18.943297+00:00",
   "channels": [
     {
       "handle": "raisingfloofz",
@@ -66,6 +66,17 @@
     }
   ],
   "videos": [
+    {
+      "id": "Bl7Z5rYqMSA",
+      "channelId": "UCM6bVi_txFlfakBPgpA1Fuw",
+      "handle": "raisingfloofz",
+      "title": "ESSA LORE! | Raising Floofz",
+      "published": "2027-01-02T11:59:28+00:00",
+      "description": "Join me in this 20 minute video as we uncover the Lore behind each of my Emotional Support Stuffed Animals!\n\n#essa #essacommunity #douglas",
+      "thumbnail": "https://i.ytimg.com/vi/Bl7Z5rYqMSA/hqdefault.jpg",
+      "tabType": "full",
+      "videoType": "full"
+    },
     {
       "id": "iAkTlXlIpmA",
       "channelId": "UCSvMD3HKwg2_RplLji4qr-g",
